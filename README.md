@@ -6,8 +6,6 @@
 
 `I am AroAce (🏳‍🌈)`
 
-`I'm currently learning Python, specifically Urwid and TUI's`
+`I'm currently learning Go (Web Apps) and C# (Game Dev)`
 
 `I use Fedora Linux`
-
-`That is all I have to say :D`
